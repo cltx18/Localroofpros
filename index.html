@@ -1,0 +1,636 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Local Roof Pros — Find a Trusted Local Roofer Near You</title>
+<meta name="description" content="Water leak? Storm damage? Get matched with vetted, licensed, and insured local roofers in the Denver Metro area in under 60 seconds. Free, no-obligation quotes.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,300;9..144,400;9..144,500;9..144,600;9..144,700;9..144,800&family=DM+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root {
+  --ink: #0E1A2B;
+  --ink-soft: #2A3A52;
+  --cream: #FAF5EE;
+  --cream-deep: #F2E9D8;
+  --clay: #B84A2B;
+  --clay-dark: #8E3719;
+  --gold: #C8943B;
+  --line: #D9CDB8;
+  --muted: #6B7280;
+}
+
+* { margin: 0; padding: 0; box-sizing: border-box; }
+
+html { scroll-behavior: smooth; }
+
+body {
+  font-family: 'DM Sans', sans-serif;
+  background: var(--cream);
+  color: var(--ink);
+  line-height: 1.5;
+  -webkit-font-smoothing: antialiased;
+  overflow-x: hidden;
+}
+
+.container { max-width: 1280px; margin: 0 auto; padding: 0 24px; }
+
+/* ===== NAV ===== */
+nav {
+  position: sticky; top: 0; z-index: 100;
+  background: rgba(250, 245, 238, 0.92);
+  backdrop-filter: blur(12px);
+  border-bottom: 1px solid var(--line);
+  padding: 16px 0;
+}
+.nav-inner { display: flex; align-items: center; justify-content: space-between; }
+.logo {
+  font-family: 'Fraunces', serif;
+  font-weight: 700; font-size: 22px;
+  letter-spacing: -0.02em;
+  display: flex; align-items: center; gap: 8px;
+}
+.logo-mark {
+  width: 28px; height: 28px;
+  display: inline-flex; align-items: center; justify-content: center;
+}
+.nav-cta {
+  display: inline-flex; align-items: center; gap: 8px;
+  background: var(--ink); color: var(--cream);
+  padding: 10px 18px; border-radius: 999px;
+  font-weight: 600; font-size: 14px;
+  text-decoration: none;
+  transition: transform .2s ease, background .2s ease;
+}
+.nav-cta:hover { background: var(--clay); transform: translateY(-1px); }
+
+/* ===== HERO ===== */
+.hero { padding: 64px 0 96px; position: relative; }
+.hero-grid {
+  display: grid; grid-template-columns: 1.2fr 1fr;
+  gap: 64px; align-items: center;
+}
+.eyebrow {
+  display: inline-flex; align-items: center; gap: 10px;
+  font-size: 13px; font-weight: 500;
+  text-transform: uppercase; letter-spacing: 0.12em;
+  color: var(--clay); margin-bottom: 24px;
+}
+.eyebrow::before {
+  content: ''; width: 24px; height: 1px; background: var(--clay);
+}
+.headline {
+  font-family: 'Fraunces', serif;
+  font-weight: 600;
+  font-size: clamp(40px, 6vw, 72px);
+  line-height: 0.98; letter-spacing: -0.03em;
+  color: var(--ink);
+}
+.headline em {
+  font-style: italic; color: var(--clay);
+  font-weight: 500;
+}
+.subhead {
+  font-size: 18px; color: var(--ink-soft);
+  margin-top: 24px; max-width: 520px; line-height: 1.55;
+}
+
+/* Lead form */
+.lead-form {
+  background: white;
+  border: 1px solid var(--line);
+  border-radius: 24px;
+  padding: 32px;
+  box-shadow: 0 20px 60px -20px rgba(14, 26, 43, 0.15),
+              0 4px 12px -4px rgba(14, 26, 43, 0.06);
+  position: relative;
+}
+.lead-form::before {
+  content: 'FREE QUOTE';
+  position: absolute; top: -12px; left: 32px;
+  background: var(--clay); color: var(--cream);
+  font-size: 11px; font-weight: 700; letter-spacing: 0.15em;
+  padding: 6px 12px; border-radius: 4px;
+}
+.lead-form h3 {
+  font-family: 'Fraunces', serif;
+  font-weight: 600; font-size: 22px;
+  letter-spacing: -0.02em;
+  margin-bottom: 6px;
+}
+.lead-form p { font-size: 14px; color: var(--muted); margin-bottom: 22px; }
+.field { margin-bottom: 14px; }
+.field label {
+  display: block; font-size: 12px; font-weight: 600;
+  text-transform: uppercase; letter-spacing: 0.08em;
+  color: var(--ink-soft); margin-bottom: 6px;
+}
+.field input, .field select {
+  width: 100%; padding: 14px 16px;
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  font-family: inherit; font-size: 16px;
+  background: var(--cream);
+  color: var(--ink);
+  transition: border .15s ease, background .15s ease;
+}
+.field input:focus, .field select:focus {
+  outline: none; border-color: var(--clay);
+  background: white;
+}
+.btn-primary {
+  width: 100%; padding: 16px;
+  background: var(--clay); color: white;
+  border: none; border-radius: 12px;
+  font-family: inherit; font-size: 16px; font-weight: 600;
+  cursor: pointer;
+  transition: background .2s ease, transform .15s ease;
+  display: inline-flex; align-items: center; justify-content: center; gap: 8px;
+}
+.btn-primary:hover { background: var(--clay-dark); transform: translateY(-1px); }
+.form-fineprint {
+  font-size: 12px; color: var(--muted);
+  margin-top: 14px; text-align: center; line-height: 1.5;
+}
+
+.trust-row {
+  display: flex; flex-wrap: wrap; gap: 24px;
+  margin-top: 40px;
+  padding-top: 32px;
+  border-top: 1px solid var(--line);
+}
+.trust-item {
+  display: flex; align-items: center; gap: 10px;
+  font-size: 14px; font-weight: 500; color: var(--ink-soft);
+}
+.trust-dot {
+  width: 8px; height: 8px; border-radius: 50%;
+  background: var(--clay);
+}
+
+/* ===== HOW IT WORKS ===== */
+.how {
+  background: var(--ink); color: var(--cream);
+  padding: 96px 0; position: relative;
+  overflow: hidden;
+}
+.how::before {
+  content: ''; position: absolute; inset: 0;
+  background: radial-gradient(ellipse at top left, rgba(184, 74, 43, 0.15), transparent 50%);
+}
+.section-header { max-width: 640px; margin-bottom: 64px; position: relative; }
+.section-eyebrow {
+  font-size: 13px; font-weight: 500;
+  text-transform: uppercase; letter-spacing: 0.12em;
+  color: var(--gold); margin-bottom: 16px;
+}
+.section-title {
+  font-family: 'Fraunces', serif;
+  font-weight: 500;
+  font-size: clamp(32px, 4vw, 48px);
+  letter-spacing: -0.02em; line-height: 1.05;
+}
+.section-title em { font-style: italic; color: var(--gold); }
+
+.steps {
+  display: grid; grid-template-columns: repeat(3, 1fr);
+  gap: 40px; position: relative;
+}
+.step { position: relative; }
+.step-num {
+  font-family: 'Fraunces', serif;
+  font-size: 64px; font-weight: 400;
+  color: var(--clay); line-height: 1;
+  margin-bottom: 20px;
+  font-feature-settings: 'lnum';
+}
+.step h3 {
+  font-family: 'Fraunces', serif;
+  font-size: 24px; font-weight: 600;
+  letter-spacing: -0.01em; margin-bottom: 10px;
+}
+.step p { color: rgba(250, 245, 238, 0.7); font-size: 15px; line-height: 1.6; }
+
+/* ===== SERVICES ===== */
+.services { padding: 96px 0; }
+.services-grid {
+  display: grid; grid-template-columns: repeat(3, 1fr);
+  gap: 1px; background: var(--line);
+  border: 1px solid var(--line); border-radius: 16px;
+  overflow: hidden;
+}
+.service {
+  background: var(--cream); padding: 32px;
+  transition: background .2s ease;
+  cursor: default;
+}
+.service:hover { background: var(--cream-deep); }
+.service-icon {
+  width: 40px; height: 40px;
+  margin-bottom: 20px;
+  color: var(--clay);
+}
+.service h4 {
+  font-family: 'Fraunces', serif;
+  font-size: 20px; font-weight: 600;
+  margin-bottom: 8px; letter-spacing: -0.01em;
+}
+.service p { font-size: 14px; color: var(--muted); line-height: 1.55; }
+
+/* ===== WHY ===== */
+.why {
+  background: var(--cream-deep);
+  padding: 96px 0;
+  border-top: 1px solid var(--line);
+  border-bottom: 1px solid var(--line);
+}
+.why-grid {
+  display: grid; grid-template-columns: 1fr 1fr;
+  gap: 80px; align-items: center;
+}
+.why-stats { display: grid; grid-template-columns: 1fr 1fr; gap: 32px; }
+.stat-num {
+  font-family: 'Fraunces', serif;
+  font-weight: 500; font-size: 56px;
+  color: var(--clay); line-height: 1;
+  letter-spacing: -0.03em;
+}
+.stat-label {
+  font-size: 14px; color: var(--ink-soft);
+  margin-top: 8px; line-height: 1.5;
+}
+
+/* ===== CITIES ===== */
+.cities { padding: 96px 0; }
+.cities-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+  gap: 4px;
+  margin-top: 40px;
+}
+.city {
+  padding: 14px 18px;
+  background: white;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  font-size: 15px;
+  color: var(--ink);
+  text-decoration: none;
+  display: flex; justify-content: space-between; align-items: center;
+  transition: all .15s ease;
+}
+.city:hover {
+  background: var(--ink); color: var(--cream);
+  border-color: var(--ink);
+}
+.city::after { content: '→'; opacity: 0.5; font-size: 14px; }
+
+/* ===== FINAL CTA ===== */
+.final-cta {
+  background: var(--ink); color: var(--cream);
+  padding: 96px 0; text-align: center;
+  position: relative; overflow: hidden;
+}
+.final-cta::before {
+  content: ''; position: absolute; inset: 0;
+  background: radial-gradient(ellipse at center, rgba(200, 148, 59, 0.18), transparent 60%);
+}
+.final-cta .container { position: relative; }
+.final-cta h2 {
+  font-family: 'Fraunces', serif;
+  font-weight: 500;
+  font-size: clamp(36px, 5vw, 56px);
+  letter-spacing: -0.02em; line-height: 1.05;
+  max-width: 720px; margin: 0 auto 24px;
+}
+.final-cta h2 em { font-style: italic; color: var(--gold); }
+.final-cta p {
+  font-size: 18px; color: rgba(250, 245, 238, 0.75);
+  max-width: 560px; margin: 0 auto 40px;
+}
+.btn-cta-large {
+  display: inline-flex; align-items: center; gap: 12px;
+  background: var(--clay); color: white;
+  padding: 18px 36px; border-radius: 999px;
+  font-size: 17px; font-weight: 600;
+  text-decoration: none;
+  transition: background .2s ease, transform .2s ease;
+}
+.btn-cta-large:hover { background: var(--clay-dark); transform: translateY(-2px); }
+
+/* ===== FOOTER ===== */
+footer {
+  background: var(--ink); color: rgba(250, 245, 238, 0.6);
+  padding: 48px 0 32px;
+  border-top: 1px solid rgba(250, 245, 238, 0.1);
+  font-size: 14px;
+}
+.footer-inner {
+  display: flex; justify-content: space-between; align-items: center;
+  flex-wrap: wrap; gap: 20px;
+}
+.footer-inner a { color: rgba(250, 245, 238, 0.8); text-decoration: none; }
+
+/* ===== MOBILE ===== */
+@media (max-width: 880px) {
+  .hero-grid, .why-grid { grid-template-columns: 1fr; gap: 40px; }
+  .steps, .services-grid { grid-template-columns: 1fr; }
+  .services-grid { border-radius: 12px; }
+  .hero { padding: 32px 0 64px; }
+  .how, .services, .why, .cities, .final-cta { padding: 64px 0; }
+  .why-stats { grid-template-columns: 1fr 1fr; gap: 24px; }
+  .stat-num { font-size: 44px; }
+  .lead-form { padding: 24px; }
+  .container { padding: 0 20px; }
+}
+
+/* ===== ANIMATIONS ===== */
+@keyframes fadeUp {
+  from { opacity: 0; transform: translateY(20px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+.hero .eyebrow { animation: fadeUp .6s ease both; }
+.hero .headline { animation: fadeUp .7s ease .1s both; }
+.hero .subhead { animation: fadeUp .7s ease .2s both; }
+.hero .trust-row { animation: fadeUp .7s ease .3s both; }
+.lead-form { animation: fadeUp .7s ease .2s both; }
+
+/* Success state */
+.success-state {
+  text-align: center; padding: 24px 0;
+}
+.success-state h3 {
+  font-family: 'Fraunces', serif;
+  font-size: 24px; color: var(--clay);
+  margin-bottom: 8px;
+}
+.success-state p { color: var(--ink-soft); font-size: 15px; }
+.checkmark {
+  width: 56px; height: 56px;
+  background: var(--clay); border-radius: 50%;
+  display: inline-flex; align-items: center; justify-content: center;
+  margin-bottom: 16px;
+  color: white;
+}
+</style>
+</head>
+<body>
+
+<!-- NAV -->
+<nav>
+  <div class="container nav-inner">
+    <div class="logo">
+      <span class="logo-mark">
+        <svg width="28" height="28" viewBox="0 0 28 28" fill="none">
+          <path d="M14 3L2 13h3v11h18V13h3L14 3z" fill="#B84A2B"/>
+          <path d="M11 16h6v8h-6v-8z" fill="#FAF5EE"/>
+        </svg>
+      </span>
+      Local Roof Pros
+    </div>
+    <a href="tel:+13035550100" class="nav-cta">
+      <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+      Call Now
+    </a>
+  </div>
+</nav>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="container hero-grid">
+    <div>
+      <div class="eyebrow">Emergency Roof Repair · Denver Metro</div>
+      <h1 class="headline">Water leak? Find a <em>trusted local roofer</em> near you.</h1>
+      <p class="subhead">Vetted, licensed, and insured roofers across the Denver Front Range. Get matched in under 60 seconds. Free, no-obligation quotes — and someone on your roof today if you need it.</p>
+      <div class="trust-row">
+        <div class="trust-item"><span class="trust-dot"></span> Licensed & Insured</div>
+        <div class="trust-item"><span class="trust-dot"></span> 24/7 Emergency Response</div>
+        <div class="trust-item"><span class="trust-dot"></span> Free Quotes</div>
+        <div class="trust-item"><span class="trust-dot"></span> Locally Owned</div>
+      </div>
+    </div>
+
+    <form class="lead-form" id="leadForm" onsubmit="return submitLead(event)">
+      <h3>Get matched in 60 seconds</h3>
+      <p>Tell us what's going on. We'll connect you with a local pro.</p>
+      <div class="field">
+        <label for="name">Your name</label>
+        <input type="text" id="name" name="name" placeholder="Jane Smith" required>
+      </div>
+      <div class="field">
+        <label for="phone">Phone</label>
+        <input type="tel" id="phone" name="phone" placeholder="(303) 555-0123" required>
+      </div>
+      <div class="field">
+        <label for="zip">ZIP Code</label>
+        <input type="text" id="zip" name="zip" placeholder="80202" pattern="[0-9]{5}" maxlength="5" required>
+      </div>
+      <div class="field">
+        <label for="issue">What's the problem?</label>
+        <select id="issue" name="issue" required>
+          <option value="">Select one...</option>
+          <option>Active leak / water coming in</option>
+          <option>Storm or hail damage</option>
+          <option>Missing or damaged shingles</option>
+          <option>Full roof replacement</option>
+          <option>Insurance claim help</option>
+          <option>Inspection / quote</option>
+          <option>Other</option>
+        </select>
+      </div>
+      <button type="submit" class="btn-primary">
+        Find My Roofer
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14M13 5l7 7-7 7"/></svg>
+      </button>
+      <p class="form-fineprint">By submitting, you agree to be contacted by a local roofer. Free service. No spam.</p>
+    </form>
+  </div>
+</section>
+
+<!-- HOW IT WORKS -->
+<section class="how">
+  <div class="container">
+    <div class="section-header">
+      <div class="section-eyebrow">How It Works</div>
+      <h2 class="section-title">From leak to <em>fix</em>, in three steps.</h2>
+    </div>
+    <div class="steps">
+      <div class="step">
+        <div class="step-num">01</div>
+        <h3>Tell us what's wrong</h3>
+        <p>Share your name, ZIP, and the issue. Takes less than a minute. Active leak? We treat it as urgent.</p>
+      </div>
+      <div class="step">
+        <div class="step-num">02</div>
+        <h3>We match you locally</h3>
+        <p>Our system routes your request to a vetted roofer in your area — licensed, insured, and ready to help.</p>
+      </div>
+      <div class="step">
+        <div class="step-num">03</div>
+        <h3>They reach out fast</h3>
+        <p>Expect a call within minutes during business hours. Free quote, no obligation. Choose if it's right for you.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SERVICES -->
+<section class="services">
+  <div class="container">
+    <div class="section-header">
+      <div class="section-eyebrow">What We Cover</div>
+      <h2 class="section-title">Every roofing job, <em>every season.</em></h2>
+    </div>
+    <div class="services-grid">
+      <div class="service">
+        <svg class="service-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 2L2 12h3v9h14v-9h3L12 2z"/><path d="M9 21v-6h6v6"/></svg>
+        <h4>Emergency Leak Repair</h4>
+        <p>Water coming in? Tarp, patch, and permanent fix. Available 24/7 across the Front Range.</p>
+      </div>
+      <div class="service">
+        <svg class="service-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M2 12s3-6 10-6 10 6 10 6-3 6-10 6-10-6-10-6z"/><circle cx="12" cy="12" r="3"/></svg>
+        <h4>Roof Inspection</h4>
+        <p>Free, no-obligation inspection. Photos, full report, honest assessment of what your roof actually needs.</p>
+      </div>
+      <div class="service">
+        <svg class="service-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"/></svg>
+        <h4>Storm & Hail Damage</h4>
+        <p>Denver gets hammered. We work with hail-experienced contractors who handle insurance claims daily.</p>
+      </div>
+      <div class="service">
+        <svg class="service-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M3 9h18M9 21V9"/></svg>
+        <h4>Full Roof Replacement</h4>
+        <p>Asphalt shingle, metal, tile, flat. Manufacturer warranties, financing options, and a clean job site.</p>
+      </div>
+      <div class="service">
+        <svg class="service-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M3 3v18h18"/><path d="M7 14l3-3 3 3 5-5"/></svg>
+        <h4>Insurance Claims</h4>
+        <p>Adjuster meetings, Xactimate-aligned estimates, supplements. Roofers who actually know the process.</p>
+      </div>
+      <div class="service">
+        <svg class="service-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M3 6h18M3 12h18M3 18h18"/></svg>
+        <h4>Gutters & Flashing</h4>
+        <p>Often the real source of "roof leaks." Repair or replace gutters, downspouts, and flashing.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- WHY -->
+<section class="why">
+  <div class="container why-grid">
+    <div>
+      <div class="section-eyebrow" style="color: var(--clay);">Why Local Roof Pros</div>
+      <h2 class="section-title" style="margin-bottom: 24px;">Built for the Front Range. Run by people who know roofs.</h2>
+      <p style="color: var(--ink-soft); font-size: 17px; line-height: 1.6;">
+        We're not a national lead broker selling your info to ten contractors. Every roofer in our network is vetted, licensed in Colorado, carries general liability insurance, and lives in the community they serve. One request, one local pro, one phone call.
+      </p>
+    </div>
+    <div class="why-stats">
+      <div>
+        <div class="stat-num">60s</div>
+        <div class="stat-label">Average match time during business hours</div>
+      </div>
+      <div>
+        <div class="stat-num">100%</div>
+        <div class="stat-label">Licensed & insured Colorado contractors</div>
+      </div>
+      <div>
+        <div class="stat-num">24/7</div>
+        <div class="stat-label">Emergency leak intake</div>
+      </div>
+      <div>
+        <div class="stat-num">$0</div>
+        <div class="stat-label">Cost to you — free, no-obligation quotes</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CITIES -->
+<section class="cities">
+  <div class="container">
+    <div class="section-header">
+      <div class="section-eyebrow">Service Area</div>
+      <h2 class="section-title">Roofers across the <em>Denver Metro</em>.</h2>
+    </div>
+    <div class="cities-list">
+      <a href="#" class="city">Denver</a>
+      <a href="#" class="city">Aurora</a>
+      <a href="#" class="city">Lakewood</a>
+      <a href="#" class="city">Arvada</a>
+      <a href="#" class="city">Westminster</a>
+      <a href="#" class="city">Thornton</a>
+      <a href="#" class="city">Centennial</a>
+      <a href="#" class="city">Highlands Ranch</a>
+      <a href="#" class="city">Littleton</a>
+      <a href="#" class="city">Englewood</a>
+      <a href="#" class="city">Wheat Ridge</a>
+      <a href="#" class="city">Broomfield</a>
+      <a href="#" class="city">Boulder</a>
+      <a href="#" class="city">Golden</a>
+      <a href="#" class="city">Parker</a>
+      <a href="#" class="city">Castle Rock</a>
+    </div>
+  </div>
+</section>
+
+<!-- FINAL CTA -->
+<section class="final-cta">
+  <div class="container">
+    <h2>Don't let a small leak turn into a <em>$30,000 problem.</em></h2>
+    <p>Most water damage starts as a tiny roof issue. Get a free inspection today and know exactly what you're dealing with.</p>
+    <a href="#leadForm" class="btn-cta-large" onclick="document.getElementById('name').focus();">
+      Get My Free Quote
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14M13 5l7 7-7 7"/></svg>
+    </a>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="container footer-inner">
+    <div>© 2026 Local Roof Pros · Denver, CO · Free homeowner service.</div>
+    <div><a href="tel:+13035550100">(303) 555-0100</a> · <a href="#">Privacy</a> · <a href="#">Terms</a></div>
+  </div>
+</footer>
+
+<script>
+async function submitLead(e) {
+  e.preventDefault();
+  const form = e.target;
+  const btn = form.querySelector('button[type="submit"]');
+  const data = Object.fromEntries(new FormData(form));
+
+  btn.disabled = true;
+  btn.innerHTML = 'Connecting...';
+
+  try {
+    const res = await fetch('/api/lead', {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify(data)
+    });
+    const result = await res.json();
+
+    form.innerHTML = `
+      <div class="success-state">
+        <div class="checkmark">
+          <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><path d="M5 13l4 4L19 7"/></svg>
+        </div>
+        <h3>You're matched!</h3>
+        <p>${result.routed ? 'A local roofer is being called right now. Expect a ring within seconds.' : "We've got your info — a roofer will follow up shortly."}</p>
+      </div>
+    `;
+  } catch (err) {
+    btn.disabled = false;
+    btn.innerHTML = 'Try again';
+    console.error(err);
+  }
+  return false;
+}
+</script>
+
+</body>
+</html>
